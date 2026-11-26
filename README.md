@@ -2,7 +2,7 @@
 
 Turns numbered images and numbered narration into one video, with a slow camera move on every scene.
 
-**Free during beta.** Film Maker updates itself: when a new version is out, it offers to install it.
+**Free.** When a new version is out, Film Maker tells you at start and links to the download.
 
 ## Download
 
@@ -11,14 +11,14 @@ Turns numbered images and numbered narration into one video, with a slow camera 
 | **macOS** 12 or newer, Apple Silicon or Intel | [Film-Maker-mac.dmg](https://github.com/VijaysinghPuwar/film-maker-releases/releases/latest/download/Film-Maker-mac.dmg) |
 | **Windows** 10 or 11, 64-bit | [Film-Maker-windows-setup.exe](https://github.com/VijaysinghPuwar/film-maker-releases/releases/latest/download/Film-Maker-windows-setup.exe) |
 
-All versions: [Releases](https://github.com/VijaysinghPuwar/film-maker-releases/releases).
+All versions and release notes: [Releases](https://github.com/VijaysinghPuwar/film-maker-releases/releases).
 
 ## Install
 
 **macOS:** open the .dmg and drag Film Maker to Applications.
 
-The beta isn't signed by Apple yet, so the first time macOS says it can't check Film Maker for malicious
-software. To open it anyway:
+Film Maker isn't signed by Apple yet, so the first time macOS says it can't check it for malicious software.
+To open it anyway:
 1. In Applications, **right-click** (or Control-click) Film Maker and choose **Open**, then **Open** again.
 2. If there is no Open button: System Settings → **Privacy & Security** → scroll down → next to the message about
    Film Maker, click **Open Anyway**, and confirm.
@@ -27,8 +27,11 @@ This is needed only once.
 
 **Windows:** run the setup. It installs for you only, no administrator rights needed.
 
-The beta isn't signed by Microsoft yet, so Windows may show "Windows protected your PC". Click **More info**, then
-**Run anyway**. Some browsers also ask whether to keep the download: choose **Keep**.
+Film Maker isn't signed by Microsoft yet, so Windows may show "Windows protected your PC". Click **More info**,
+then **Run anyway**. If your browser asks whether to keep the download, choose **Keep**.
+
+**New version:** download it from the link above and install it over the old one. Your settings, recent projects and
+work files stay.
 
 ## System requirements
 
@@ -39,7 +42,7 @@ Film Maker makes H.264 video with the encoder the computer already has.
 
 **Windows**
 - Windows 10 or 11, 64-bit.
-- One of these, the first that works is used:
+- One of these; the first that works is used:
   1. NVIDIA graphics (GeForce, RTX, Quadro) with driver 471.41 or newer
   2. AMD Radeon graphics (a card, or Ryzen processor graphics) with a current driver
   3. Intel graphics with Quick Sync (6th-generation Core or newer)
