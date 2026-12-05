@@ -2,7 +2,8 @@
 
 Turns numbered images and numbered narration into one video, with a slow camera move on every scene.
 
-**Free.** When a new version is out, Film Maker tells you at start and links to the download.
+Free to try: every feature, no limits, with a small Film Maker mark on your videos. A one-time purchase of $50 on
+Patreon removes the mark: you get a licence key to type in Settings → **Licence** → **Enter key**.
 
 ## Download
 
@@ -30,8 +31,8 @@ This is needed only once.
 Film Maker isn't signed by Microsoft yet, so Windows may show "Windows protected your PC". Click **More info**,
 then **Run anyway**. If your browser asks whether to keep the download, choose **Keep**.
 
-**New version:** download it from the link above and install it over the old one. Your settings, recent projects and
-work files stay.
+**New version:** Film Maker updates itself. When a new version is out it asks at start, downloads it and opens again
+(never while a video is rendering). Your settings, licence, recent projects and work files stay.
 
 ## System requirements
 
